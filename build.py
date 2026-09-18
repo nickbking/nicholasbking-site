@@ -200,7 +200,7 @@ ABOUT_TEXT_PARAGRAPHS = [
     "Max Bell School of Public Policy. I am also the associate director of the Trottier "
     "Institute for Science and Public Policy.",
 
-    "I&rsquo;m interested in opening black boxes. I study how evidence, expertise, and value "
+    "I study how evidence, expertise, and value "
     "judgments shape public health and public policy, and how commonly-used tools and "
     "approaches can be manipulated and may encode assumptions that go unexamined.",
 
@@ -211,10 +211,10 @@ ABOUT_TEXT_PARAGRAPHS = [
     "improve scientific transparency.",
 
     "I teach courses on artificial intelligence and public policy, evidence and expertise in "
-    "policy, and public health ethics at McGill University.",
+    "policy, and public health ethics.",
 
-    "In my spare time I play the bass, compose music, go rock climbing, and take pictures. "
-    "I&rsquo;m also learning to play the drums.",
+    "In my spare time I play the bass, compose music, go rock climbing, and take pictures, "
+    "and I'm learning to play the drums.",
 ]
 
 

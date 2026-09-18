@@ -2,7 +2,7 @@
 # Structured content for Nicholas B. King's academic site, transcribed from his CV (2026).
 
 JOURNAL_ARTICLES = [
-    ("2026", 'Balvi I, Lexchin J, Galea S, <strong>King NB</strong>, Davidovitch N. "Artificial Intelligence and the Commercial Determinants of Health: New Mechanisms of Commercial Influence."<em>BMJ</em> (forthcoming).'),
+    ("2026", 'Balvi I, Lexchin J, Galea S, <strong>King NB</strong>, Davidovitch N. "Artificial Intelligence and the Commercial Determinants of Health: New Mechanisms of Commercial Influence." <em>BMJ</em> 394.'),
     ("2025", 'DeBono N, Amar V*, Hardy H*, Schubauer-Berigan M, Ruths D, <strong>King NB</strong>. "A large language model-based tool for identifying relationships to industry in research on the carcinogenicity of benzene, cobalt, and aspartame." <em>Environmental Health</em> 24.'),
     ("2025", 'DeBono N, Amar V*, Hardy H*, Schubauer-Berigan M, Ruths D, <strong>King NB</strong>. "The use of a large language model to identify industry-funded research in carcinogenic hazard evaluations." <em>Occupational &amp; Environmental Medicine</em> 82.'),
     ("2023", 'Trudeau C*, <strong>King NB</strong>, Guastavino C. "Investigating sonic injustice: a review of published research." <em>Social Science &amp; Medicine</em> 326.'),
@@ -311,6 +311,7 @@ SELECTED_GRANTS = [
 # (date, title) for talks. Only entries with a confirmed source link are included.
 
 PUBLICATION_LINKS = {
+    'Balvi I, Lexchin J, Galea S, <strong>King NB</strong>, Davidovitch N. "Artificial Intelligence and the Commercial Determinants of Health: New Mechanisms of Commercial Influence." <em>BMJ</em> 394.': "https://www.bmj.com/content/394/bmj-2026-100272.full?",
     'DeBono N, Amar V*, Hardy H*, Schubauer-Berigan M, Ruths D, <strong>King NB</strong>. "The use of a large language model to identify industry-funded research in carcinogenic hazard evaluations." <em>Occupational &amp; Environmental Medicine</em> 82.': "https://oem.bmj.com/content/82/Suppl_2/A87.3.abstract",
     'Trudeau C*, <strong>King NB</strong>, Guastavino C. "Investigating sonic injustice: a review of published research." <em>Social Science &amp; Medicine</em> 326.': "https://www.sciencedirect.com/science/article/pii/S0277953623002769?",
     'Dimitris M*, Gittings M*, <strong>King NB</strong>. "How Global is Global Health Research? A Large-Scale Analysis of Trends in Authorship." <em>BMJ Global Health</em> 6(1).': "https://gh.bmj.com/content/6/1/e003758",
