@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screening Tool — Nicholas B. King</title>
+  <meta name="description" content="Screening Trade-offs: an interactive teaching tool on sensitivity, specificity, base rate, and the ethics of disease screening.">
+  <link rel="icon" type="image/png" href="images/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <meta name="mysite-directory" content="garyking.org/mysite">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary">
+      <a class="brand" href="index.html">Nicholas B. King</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="software.html">Software</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="screening-tool.html" class="active">Screening Tool</a></li>
+        <li><a href="media.html">Media</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="container" style="padding-top:24px;">
+      <iframe
+        id="screening-tool-frame"
+        src="tools/screening-tradeoffs.html"
+        title="Screening Trade-offs &mdash; interactive dashboard"
+        loading="lazy"
+        style="width:100%; height:2200px; border:0; display:block;">
+      </iframe>
+    </section>
+    <script>
+      (function () {
+        var frame = document.getElementById("screening-tool-frame");
+        function fit() {
+          try {
+            var doc = frame.contentWindow.document;
+            var h = Math.max(
+              doc.documentElement.scrollHeight,
+              doc.body ? doc.body.scrollHeight : 0
+            );
+            if (h) { frame.style.height = h + "px"; }
+          } catch (e) { /* ignore cross-origin edge cases */ }
+        }
+        frame.addEventListener("load", function () {
+          fit();
+          setTimeout(fit, 200);
+          try {
+            new ResizeObserver(fit).observe(frame.contentWindow.document.documentElement);
+          } catch (e) {}
+        });
+        window.addEventListener("resize", fit);
+      })();
+    </script>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Nicholas B. King</strong><br>
+        Associate Professor, McGill University<br>
+        <a href="mailto:nicholas.king@mcgill.ca">nicholas.king@mcgill.ca</a>
+      </div>
+      <ul class="footer-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="software.html">Software</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="screening-tool.html">Screening Tool</a></li>
+        <li><a href="media.html">Media</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-credit">Created using <a href="https://garyking.org/mysite">GaryKing.org/mysite</a></div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

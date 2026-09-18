@@ -15,6 +15,7 @@ NAV = [
     ("publications.html", "Publications"),
     ("software.html", "Software"),
     ("teaching.html", "Teaching"),
+    ("screening-tool.html", "Screening Tool"),
     ("media.html", "Media"),
     ("contact.html", "Contact"),
 ]
@@ -363,6 +364,50 @@ def build_teaching():
     )
 
 
+# ---------------------------------------------------------------- screening-tool.html
+
+def build_screening_tool():
+    body = """    <section class="container" style="padding-top:24px;">
+      <iframe
+        id="screening-tool-frame"
+        src="tools/screening-tradeoffs.html"
+        title="Screening Trade-offs &mdash; interactive dashboard"
+        loading="lazy"
+        style="width:100%; height:2200px; border:0; display:block;">
+      </iframe>
+    </section>
+    <script>
+      (function () {
+        var frame = document.getElementById("screening-tool-frame");
+        function fit() {
+          try {
+            var doc = frame.contentWindow.document;
+            var h = Math.max(
+              doc.documentElement.scrollHeight,
+              doc.body ? doc.body.scrollHeight : 0
+            );
+            if (h) { frame.style.height = h + "px"; }
+          } catch (e) { /* ignore cross-origin edge cases */ }
+        }
+        frame.addEventListener("load", function () {
+          fit();
+          setTimeout(fit, 200);
+          try {
+            new ResizeObserver(fit).observe(frame.contentWindow.document.documentElement);
+          } catch (e) {}
+        });
+        window.addEventListener("resize", fit);
+      })();
+    </script>
+"""
+    write_page(
+        "screening-tool.html",
+        "Screening Tool",
+        "Screening Trade-offs: an interactive teaching tool on sensitivity, specificity, base rate, and the ethics of disease screening.",
+        body,
+    )
+
+
 # ---------------------------------------------------------------- contact.html
 
 def build_contact():
@@ -422,6 +467,7 @@ if __name__ == "__main__":
     build_publications()
     build_software()
     build_teaching()
+    build_screening_tool()
     build_contact()
     build_media()
     print("Build complete.")
