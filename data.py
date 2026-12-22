@@ -2,6 +2,7 @@
 # Structured content for Nicholas B. King's academic site, transcribed from his CV (2026).
 
 JOURNAL_ARTICLES = [
+    ("2027", 'Nandi A, Batomen B, Moreno G, <strong>King NB</strong>, Shrier I, Platt RW, Ramos R, Smith JEH, Klein T, Harper S. "Falling down to stay ahead? A descriptive study of apparent injuries in a professional football tournament." <em>Football Studies</em> 3.'),
     ("2026", 'Balvi I, Lexchin J, Galea S, <strong>King NB</strong>, Davidovitch N. "Artificial Intelligence and the Commercial Determinants of Health: New Mechanisms of Commercial Influence." <em>BMJ</em> 394.'),
     ("2025", 'DeBono N, Amar V*, Hardy H*, Schubauer-Berigan M, Ruths D, <strong>King NB</strong>. "A large language model-based tool for identifying relationships to industry in research on the carcinogenicity of benzene, cobalt, and aspartame." <em>Environmental Health</em> 24.'),
     ("2025", 'DeBono N, Amar V*, Hardy H*, Schubauer-Berigan M, Ruths D, <strong>King NB</strong>. "The use of a large language model to identify industry-funded research in carcinogenic hazard evaluations." <em>Occupational &amp; Environmental Medicine</em> 82.'),
@@ -311,6 +312,7 @@ SELECTED_GRANTS = [
 # (date, title) for talks. Only entries with a confirmed source link are included.
 
 PUBLICATION_LINKS = {
+    'Nandi A, Batomen B, Moreno G, <strong>King NB</strong>, Shrier I, Platt RW, Ramos R, Smith JEH, Klein T, Harper S. "Falling down to stay ahead? A descriptive study of apparent injuries in a professional football tournament." <em>Football Studies</em> 3.': "https://www.sciencedirect.com/science/article/pii/S3051268926001017?",
     'Balvi I, Lexchin J, Galea S, <strong>King NB</strong>, Davidovitch N. "Artificial Intelligence and the Commercial Determinants of Health: New Mechanisms of Commercial Influence." <em>BMJ</em> 394.': "https://www.bmj.com/content/394/bmj-2026-100272.full?",
     'DeBono N, Amar V*, Hardy H*, Schubauer-Berigan M, Ruths D, <strong>King NB</strong>. "The use of a large language model to identify industry-funded research in carcinogenic hazard evaluations." <em>Occupational &amp; Environmental Medicine</em> 82.': "https://oem.bmj.com/content/82/Suppl_2/A87.3.abstract",
     'Trudeau C*, <strong>King NB</strong>, Guastavino C. "Investigating sonic injustice: a review of published research." <em>Social Science &amp; Medicine</em> 326.': "https://www.sciencedirect.com/science/article/pii/S0277953623002769?",
